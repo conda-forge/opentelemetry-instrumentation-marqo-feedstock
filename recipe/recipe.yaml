@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-marqo
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_marqo-${{ version }}.tar.gz
-  sha256: 4406ac778dfef6417e7bcb07ddd9f19375e125da74329bab2d1ebb13bdcc6b1f
+  sha256: 77aa4fdb737f107aa222c7086d0cf5003d505e0a4ef26cf46a5216eeda523c96
 
 build:
   number: 0
